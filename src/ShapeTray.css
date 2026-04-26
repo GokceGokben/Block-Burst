@@ -1,0 +1,113 @@
+.shape-tray {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  min-height: 0;
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+  background: rgba(139, 92, 246, 0.1);
+  border-radius: 16px;
+  border: 2px solid rgba(139, 92, 246, 0.35);
+  box-shadow: 0 8px 0 rgba(68,0,160,0.4), 0 0 20px rgba(99,40,200,0.2);
+  margin-top: 0;
+  flex-shrink: 0;
+}
+
+@media (min-width: 400px) and (min-height: 700px) {
+  .shape-tray {
+    gap: 24px;
+    padding: 16px 20px;
+    margin-top: 8px;
+  }
+}
+
+.shape-preview {
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+  padding: 4px;
+  touch-action: none;
+  cursor: grab;
+  transition: transform 0.15s cubic-bezier(0.175, 0.885, 0.32, 1.275), filter 0.15s;
+}
+
+.shape-preview:active {
+  cursor: grabbing;
+}
+
+.shape-preview.dragging {
+  transform: scale(1.2) translateY(-10px);
+  filter: drop-shadow(0 12px 0 rgba(0,0,0,0.4));
+  z-index: 100;
+}
+
+.shape-row {
+  display: flex;
+}
+
+.shape-cell {
+  width: clamp(18px, 4vw, 24px);
+  height: clamp(18px, 4vw, 24px);
+  margin: 1px;
+  border-radius: 4px;
+  background-color: transparent;
+  transition: all 0.1s ease;
+}
+
+.shape-cell.filled {
+  background-color: #38bdf8;
+  box-shadow:
+    inset 0 3px 0 rgba(255,255,255,0.3),
+    inset 0 -3px 0 rgba(0,0,0,0.15),
+    0 3px 0 #0284c7,
+    0 0 6px rgba(56,189,248,0.3);
+}
+
+.shape-cell.filled.dragging {
+  background-color: #38bdf8 !important;
+  box-shadow:
+    inset 0 4px 0 rgba(255,255,255,0.4),
+    inset 0 -4px 0 rgba(0,0,0,0.2),
+    0 6px 0 #0284c7,
+    0 0 14px rgba(56,189,248,0.5);
+}
+
+/* Burst Bomb Styles */
+.shape-cell.filled.bomb {
+  background-color: #ef4444;
+  box-shadow:
+    inset 0 3px 0 rgba(255,255,255,0.3),
+    inset 0 -3px 0 rgba(0,0,0,0.2),
+    0 3px 0 #b91c1c,
+    0 0 8px rgba(239,68,68,0.4);
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.shape-cell.filled.bomb.dragging {
+  background-color: #ef4444;
+  box-shadow:
+    inset 0 4px 0 rgba(255,255,255,0.4),
+    inset 0 -4px 0 rgba(0,0,0,0.2),
+    0 6px 0 #b91c1c,
+    0 0 16px rgba(239,68,68,0.6);
+}
+
+.bomb-core {
+  width: 45%;
+  height: 45%;
+  background-color: #fbbf24;
+  border-radius: 3px;
+  box-shadow: inset 0 2px 0 rgba(0,0,0,0.15), 0 2px 0 rgba(255,255,255,0.4);
+  animation: bombTickTray 1s infinite steps(2);
+}
+
+@keyframes bombTickTray {
+  0%   { background-color: #fbbf24; }
+  100% { background-color: #fb923c; }
+}
