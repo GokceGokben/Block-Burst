@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Block-Burst/static/css/main.02b5f675.css",
+    "main.js": "/Block-Burst/static/js/main.83ad83bd.js",
+    "static/media/mori_sound-fx-game-over-497165.mp3": "/Block-Burst/static/media/mori_sound-fx-game-over-497165.69ec7d49a96b0400c8dd.mp3",
+    "static/media/floraphonic-block-heel-footstep-2-184069 (1).mp3": "/Block-Burst/static/media/floraphonic-block-heel-footstep-2-184069 (1).05b89510d260800aab5f.mp3",
+    "index.html": "/Block-Burst/index.html",
+    "main.02b5f675.css.map": "/Block-Burst/static/css/main.02b5f675.css.map",
+    "main.83ad83bd.js.map": "/Block-Burst/static/js/main.83ad83bd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.02b5f675.css",
+    "static/js/main.83ad83bd.js"
+  ]
+}
