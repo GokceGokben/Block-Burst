@@ -2,6 +2,8 @@
 
 A block puzzle game where you drag and drop shapes onto an 8x8 grid.
 
+https://gokcegokben.github.io/Block-Burst/
+
 ## Features
 
 - Mouse and touch screen support (drag & drop)
